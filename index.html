@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1.0">
+        <title>Bethlehem Church - A place to grow in faith, hope, and love</title>
+        <meta name="description"
+              content="Bethlehem Church in Reidsville, NC — a Christian community that welcomes you with love. Come grow with us in faith, hope, and love.">
+
+        <!-- Open Graph / Social Media -->
+        <meta property="og:title"
+              content="Bethlehem Church - Faith, Hope, and Love">
+        <meta property="og:description"
+              content="A place to grow in faith, hope, and love">
+        <meta property="og:type"
+              content="website">
+        <meta property="og:url"
+              content="https://bethlehemchurch.org/">
+        <meta property="og:image"
+              content="https://bethlehemchurch.org/assets/img/hero.png">
+        <meta property="og:locale"
+              content="en_US">
+
+        <link rel="preload"
+              as="image"
+              href="assets/img/hero.png"
+              fetchpriority="high">
+
+        <script type="application/ld+json">
+            {
+              "@context": "https://schema.org",
+              "@type": "Church",
+              "name": "Bethlehem Church",
+              "url": "https://bethlehemchurch.org/",
+              "logo": "https://bethlehemchurch.org/assets/img/logo.png",
+              "image": "https://bethlehemchurch.org/assets/img/hero.png",
+              "telephone": "+1 (336) 623-4072",
+              "email": "info@bethlehemchurch.org",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "1891 Bethlehem Church Rd",
+                "addressLocality": "Reidsville",
+                "addressRegion": "NC",
+                "postalCode": "27320",
+                "addressCountry": "US"
+              }
+            }
+        </script>
+
+        <!-- Google Fonts -->
+        <link rel="preconnect"
+              href="https://fonts.googleapis.com">
+        <link rel="preconnect"
+              href="https://fonts.gstatic.com"
+              crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nunito+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+              rel="stylesheet">
+
+        <!-- Font Awesome -->
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <!-- TailwindCSS -->
+        <link href="./css/main.css"
+              rel="stylesheet">
+    </head>
+
+    <body class="font-inter text-gray-800 bg-soft-gray">
+        <a class="skip-link"
+           href="#main-content">Skip to content</a>
+        <!-- ============ TOPBAR ============ -->
+        <div class="bg-primary text-white py-2">
+            <div class="container-custom">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-3">
+                    <div
+                         class="flex flex-col sm:flex-row flex-wrap items-center justify-center md:justify-start gap-2 sm:gap-4 text-sm w-full md:w-auto">
+                        <a href="tel:+13366234072"
+                           class="flex items-center gap-2 hover:text-gold-accent transition-colors">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (336) 623-4072</span>
+                        </a>
+                        <a href="mailto:info@bethlehemchurch.org"
+                           class="flex items-center gap-2 hover:text-gold-accent transition-colors">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@bethlehemchurch.org</span>
+                        </a>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-center gap-3 w-full md:w-auto">
+                        <div class="flex gap-3 justify-center">
+                            <a href="https://www.facebook.com/bethlehemreidsville"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Facebook"
+                               class="hover:text-gold-accent transition-colors"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.youtube.com/@bethlehemumcreidsville6639"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="YouTube"
+                               class="hover:text-gold-accent transition-colors"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ NAVBAR ============ -->
+        <nav id="navbar"
+             aria-label="Primary navigation"
+             class="sticky top-0 w-full z-50 transition-all duration-300 navbar-glass py-3">
+            <div class="container-custom">
+                <div class="flex justify-between items-center">
+                    <a href="index.html"
+                       class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-gradient-to-br rounded-full flex items-center justify-center">
+                            <img src="assets/img/logo.png"
+                                 alt="Bethlehem Church logo"
+                                 width="48"
+                                 height="48">
+                        </div>
+                        <div class="block leading-tight">
+                            <p class="font-playfair text-base sm:text-xl font-bold text-gray-900">Bethlehem</p>
+                            <p class="text-[10px] sm:text-xs text-gray-600">Church</p>
+                        </div>
+                    </a>
+
+                    <!-- Desktop Menu -->
+                    <div class="hidden lg:flex items-center gap-8">
+                        <a href="index.html"
+                           class="nav-link font-medium text-gray-800 hover:text-gold-accent transition-colors">Home</a>
+                        <a href="quienes-somos.html"
+                           class="nav-link font-medium text-gray-800 hover:text-gold-accent transition-colors">About
+                            Us</a>
+                        <a href="ministerios.html"
+                           class="nav-link font-medium text-gray-800 hover:text-gold-accent transition-colors">Ministries</a>
+                        <a href="horarios.html"
+                           class="nav-link font-medium text-gray-800 hover:text-gold-accent transition-colors">Service
+                            Times</a>
+                        <a href="contacto.html"
+                           class="nav-link font-medium text-gray-800 hover:text-gold-accent transition-colors">Contact</a>
+                        <a href="contacto.html"
+                           class="btn-primary">Visit Us</a>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn"
+                            class="lg:hidden text-2xl text-gray-800"
+                            type="button"
+                            aria-label="Open menu"
+                            aria-controls="mobile-menu"
+                            aria-expanded="false">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile menu overlay -->
+        <div id="mobile-overlay"
+             aria-hidden="true"
+             class="fixed inset-0 bg-black/50 backdrop-blur-sm z-40 hidden opacity-0 transition-opacity duration-300">
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+             role="dialog"
+             aria-modal="true"
+             aria-label="Menu"
+             aria-hidden="true"
+             class="fixed top-0 left-0 h-full w-4/5 max-w-xs bg-white z-50 transform -translate-x-full transition-transform duration-300 lg:hidden">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-8">
+                    <div class="flex items-center gap-3">
+                        <div
+                             class="w-10 h-10 bg-gradient-to-br from-gold-accent to-warm-accent rounded-full flex items-center justify-center">
+                            <img src="assets/img/logo.png"
+                                 alt="Bethlehem Church logo"
+                                 width="28"
+                                 height="28"
+                                 class="w-7 h-7">
+                        </div>
+                        <span class="font-playfair text-lg font-bold">Bethlehem</span>
+                    </div>
+                    <button id="close-menu-btn"
+                            class="text-2xl text-gray-600 hover:text-gray-900"
+                            type="button"
+                            aria-label="Close menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <a href="index.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Home</a>
+                    <a href="quienes-somos.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">About
+                        Us</a>
+                    <a href="ministerios.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Ministries</a>
+                    <a href="horarios.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Service
+                        Times</a>
+                    <a href="contacto.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Contact</a>
+                    <a href="contacto.html"
+                       class="btn-primary inline-block text-center mt-4 py-3">Visit Us</a>
+                </div>
+            </div>
+        </div>
+
+        <main id="main-content">
+            <!-- ============ HERO SECTION ============ -->
+            <section class="relative h-screen flex items-center justify-center overflow-hidden">
+                <div class="absolute inset-0">
+                    <img src="assets/img/hero.png"
+                         alt="Modern church"
+                         class="w-full h-full object-cover"
+                         loading="eager">
+                    <div class="absolute inset-0 bg-gradient-to-b from-primary/70 to-primary/90"></div>
+                </div>
+
+                <div class="relative z-10 container-custom text-center text-white">
+                    <div class="reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins">Welcome to the family
+                        </p>
+                        <h1 class="font-playfair text-5xl md:text-7xl font-bold mb-6 text-shadow-lg">
+                            Together in Faith-Growing<br>
+                            <span
+                                  class="bg-gradient-to-r from-gold-accent to-warm-accent bg-clip-text text-transparent">in
+                                Grace-Making a Difference</span>
+                        </h1>
+                        <p class="text-xl md:text-2xl mb-10 max-w-3xl mx-auto text-gray-200">
+                            Discover a community that loves you, helps you grow spiritually, and walks with you on your
+                            faith journey.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="horarios.html"
+                               class="btn-primary inline-block">View Service Times</a>
+                            <a href="quienes-somos.html"
+                               class="btn-secondary inline-block">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SVG Divider -->
+            <svg xmlns="http://www.w3.org/2000/svg"
+                 viewBox="0 0 1440 320">
+                <path fill="#1c2729ff"
+                      fill-opacity="1"
+                      d="M0,160L48,133.3C96,107,192,53,288,58.7C384,64,480,128,576,144C672,160,768,128,864,101.3C960,75,1056,53,1152,48C1248,43,1344,53,1392,58.7L1440,64L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z">
+                </path>
+            </svg>
+
+
+
+            <!-- ============ WELCOME SECTION ============ -->
+            <section class="padding-bottom bg-soft-gray">
+                <div class="container-custom">
+                    <div class="grid lg:grid-cols-2 gap-16 items-center">
+                        <div class="reveal">
+                            <div class="welcome-art">
+                                <div class="welcome-art__back"
+                                     aria-hidden="true"></div>
+                                <div class="welcome-art__front">
+                                    <div class="welcome-art__media">
+                                        <img src="assets/img/welcome.png"
+                                             alt="Christian community"
+                                             loading="lazy">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="reveal">
+                            <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">
+                                Welcome</p>
+                            <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-6 text-primary">A home for
+                                everyone</h2>
+                            <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                                At Bethlehem Church, we believe every person is unique and valuable. We are a diverse
+                                community that celebrates life and walks together in faith, supporting one another
+                                every step of the way.
+                            </p>
+                            <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                                Our doors are always open to you, no matter what season of life you're in. Here you'll
+                                find love, acceptance, and a place where you can grow spiritually.
+                            </p>
+                            <div class="grid grid-cols-3 gap-6">
+                                <div class="text-center">
+                                    <i class="fa-solid fa-heart-circle-plus text-4xl text-gold-accent mb-3"></i>
+                                    <p class="font-semibold">Love</p>
+                                </div>
+                                <div class="text-center">
+                                    <i class="fa-solid fa-hands-holding-child text-4xl text-gold-accent mb-3"></i>
+                                    <p class="font-semibold">Faith</p>
+                                </div>
+                                <div class="text-center">
+                                    <i class="fa-solid fa-people-roof text-4xl text-gold-accent mb-3"></i>
+                                    <p class="font-semibold">Community</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ PASTORS SECTION ============ -->
+            <section class="section-padding surface-a">
+                <div class="container-custom">
+                    <div class="text-center mb-16 reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">Our Team
+                        </p>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary">Meet our pastors</h2>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Pastor 1 -->
+                        <div
+                             class="reveal bg-white rounded-2xl shadow-xl overflow-hidden card-hover team-card thumb-parent">
+                            <div class="thumb-media">
+                                <img src="assets/img/pastors.jpg"
+                                     alt="Lead Pastor"
+                                     class="w-full h-80 object-cover"
+                                     loading="lazy">
+                            </div>
+                            <div class="p-6">
+                                <h4 class="font-playfair text-2xl font-bold mb-1">Juan A. Hernández & Yadanis</h4>
+                                <p class="text-gold-accent mb-4">Lead Pastor</p>
+                                <p class="text-gray-600 mb-4">Leading our community with wisdom and love for over 15
+                                    years.</p>
+                                <div class="flex gap-3">
+                                    <a href="https://www.facebook.com/bethlehemreidsville"
+                                       target="_blank"
+                                       rel="noopener noreferrer"
+                                       aria-label="Facebook"
+                                       class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-gold-accent hover:text-white transition-all">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pastor 2 -->
+                        <div
+                             class="reveal bg-white rounded-2xl shadow-xl overflow-hidden card-hover team-card thumb-parent">
+                            <div class="thumb-media">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80"
+                                     alt="Women's Pastor"
+                                     class="w-full h-80 object-cover"
+                                     loading="lazy">
+                            </div>
+                            <div class="p-6">
+                                <h4 class="font-playfair text-2xl font-bold mb-1">Sarah Johnson</h4>
+                                <p class="text-gold-accent mb-4">Women's Pastor</p>
+                                <p class="text-gray-600 mb-4">Walking with women on their journey of faith and
+                                    transformation.
+                                </p>
+                                <div class="flex gap-3">
+                                    <a href="https://www.facebook.com/bethlehemreidsville"
+                                       target="_blank"
+                                       rel="noopener noreferrer"
+                                       aria-label="Facebook"
+                                       class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-gold-accent hover:text-white transition-all">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pastor 3 -->
+                        <div
+                             class="reveal bg-white rounded-2xl shadow-xl overflow-hidden card-hover team-card thumb-parent">
+                            <div class="thumb-media">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=600&q=80"
+                                     alt="Youth Pastor"
+                                     class="w-full h-80 object-cover"
+                                     loading="lazy">
+                            </div>
+                            <div class="p-6">
+                                <h4 class="font-playfair text-2xl font-bold mb-1">Michael Chen</h4>
+                                <p class="text-gold-accent mb-4">Youth Pastor</p>
+                                <p class="text-gray-600 mb-4">Inspiring the next generation to live a life with
+                                    purpose.</p>
+                                <div class="flex gap-3">
+                                    <a href="https://www.facebook.com/bethlehemreidsville"
+                                       target="_blank"
+                                       rel="noopener noreferrer"
+                                       aria-label="Facebook"
+                                       class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center hover:bg-gold-accent hover:text-white transition-all">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ FEATURED MINISTRIES ============ -->
+            <section class="section-padding relative text-white overflow-hidden"
+                     style="background-image: url('assets/img/congregation.png'); background-attachment: fixed; background-position: center; background-repeat: no-repeat; background-size: cover;">
+                <div class="absolute inset-0 bg-primary/90"></div>
+                <div class="container-custom relative z-10">
+                    <div class="text-center mb-16 reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">Our
+                            Ministries</p>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold">Making an impact together</h2>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <!-- Ministerio 1 -->
+                        <a href="ministerios.html#infantil"
+                           class="reveal ministry-card text-center p-6 rounded-2xl glassmorphism"
+                           aria-label="Go to Kids Ministry">
+                            <div
+                                 class="w-20 h-20 bg-gradient-to-br from-gold-accent to-warm-accent rounded-full flex items-center justify-center mx-auto mb-6">
+                                <i class="fas fa-child text-3xl"></i>
+                            </div>
+                            <h3 class="font-playfair text-xl font-bold mb-3">Kids Ministry</h3>
+                            <p class="text-gray-300">Building a foundation of faith in children with love and care.
+                            </p>
+                        </a>
+
+                        <!-- Ministerio 2 -->
+                        <a href="ministerios.html#jovenes"
+                           class="reveal ministry-card text-center p-6 rounded-2xl glassmorphism"
+                           aria-label="Go to Youth Ministry">
+                            <div
+                                 class="w-20 h-20 bg-gradient-to-br from-gold-accent to-warm-accent rounded-full flex items-center justify-center mx-auto mb-6">
+                                <i class="fas fa-users text-3xl"></i>
+                            </div>
+                            <h3 class="font-playfair text-xl font-bold mb-3">Youth</h3>
+                            <p class="text-gray-300">A place for students to find their purpose in Christ.</p>
+                        </a>
+
+                        <!-- Ministerio 3 -->
+                        <a href="ministerios.html#alabanza"
+                           class="reveal ministry-card text-center p-6 rounded-2xl glassmorphism"
+                           aria-label="Go to Worship Ministry">
+                            <div
+                                 class="w-20 h-20 bg-gradient-to-br from-gold-accent to-warm-accent rounded-full flex items-center justify-center mx-auto mb-6">
+                                <i class="fas fa-music text-3xl"></i>
+                            </div>
+                            <h3 class="font-playfair text-xl font-bold mb-3">Worship</h3>
+                            <p class="text-gray-300">Leading people into God's presence through music and worship.</p>
+                        </a>
+
+                        <!-- Ministerio 4 -->
+                        <a href="ministerios.html#oracion"
+                           class="reveal ministry-card text-center p-6 rounded-2xl glassmorphism"
+                           aria-label="Go to Prayer Ministry">
+                            <div
+                                 class="w-20 h-20 bg-gradient-to-br from-gold-accent to-warm-accent rounded-full flex items-center justify-center mx-auto mb-6">
+                                <i class="fas fa-hands-praying text-3xl"></i>
+                            </div>
+                            <h3 class="font-playfair text-xl font-bold mb-3">Prayer</h3>
+                            <p class="text-gray-300">United in prayer, interceding for our community and the world.</p>
+                        </a>
+                    </div>
+
+                    <div class="text-center mt-12">
+                        <a href="ministerios.html"
+                           class="btn-primary inline-block">View All Ministries</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ UPCOMING EVENTS ============ -->
+            <section class="section-padding bg-cream">
+                <div class="container-custom">
+                    <div class="text-center mb-16 reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">Coming Up
+                        </p>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary">Special Events</h2>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Evento 1 -->
+                        <div class="reveal bg-white rounded-2xl shadow-xl overflow-hidden card-hover thumb-parent">
+                            <div class="relative thumb-media">
+                                <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600&q=80"
+                                     alt="Women's conference"
+                                     class="w-full h-48 object-cover"
+                                     loading="lazy">
+                                <div
+                                     class="absolute top-4 left-4 bg-gold-accent text-white px-4 py-2 rounded-full text-sm font-bold thumb-badge">
+                                    <i class="fas fa-calendar mr-2"></i>June 15
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold mb-2">Women's Conference 2026</h3>
+                                <p class="text-gray-600 mb-4">A weekend of spiritual renewal and fellowship.</p>
+                                <a href="contacto.html#contact-form"
+                                   class="text-gold-contrast font-semibold hover:underline">Learn more →</a>
+                            </div>
+                        </div>
+
+                        <!-- Evento 2 -->
+                        <div class="reveal bg-white rounded-2xl shadow-xl overflow-hidden card-hover thumb-parent">
+                            <div class="relative thumb-media">
+                                <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&q=80"
+                                     alt="Youth camp"
+                                     class="w-full h-48 object-cover"
+                                     loading="lazy">
+                                <div
+                                     class="absolute top-4 left-4 bg-gold-accent text-white px-4 py-2 rounded-full text-sm font-bold thumb-badge">
+                                    <i class="fas fa-calendar mr-2"></i>July 22
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold mb-2">Summer Camp</h3>
+                                <p class="text-gray-600 mb-4">Adventure, faith, and friends at our annual youth camp.
+                                </p>
+                                <a href="contacto.html#contact-form"
+                                   class="text-gold-contrast font-semibold hover:underline">Learn more →</a>
+                            </div>
+                        </div>
+
+                        <!-- Evento 3 -->
+                        <div class="reveal bg-white rounded-2xl shadow-xl overflow-hidden card-hover thumb-parent">
+                            <div class="relative thumb-media">
+                                <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=600&q=80"
+                                     alt="Community service"
+                                     class="w-full h-48 object-cover"
+                                     loading="lazy">
+                                <div
+                                     class="absolute top-4 left-4 bg-gold-accent text-white px-4 py-2 rounded-full text-sm font-bold thumb-badge">
+                                    <i class="fas fa-calendar mr-2"></i>August 5
+                                </div>
+                            </div>
+                            <div class="p-6">
+                                <h3 class="font-playfair text-xl font-bold mb-2">Day of Service</h3>
+                                <p class="text-gray-600 mb-4">Serving our community with love and practical action.
+                                </p>
+                                <a href="contacto.html#contact-form"
+                                   class="text-gold-contrast font-semibold hover:underline">Learn more →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ STATS ============ -->
+            <section class="relative py-32 parallax-bg"
+                     style="background-image: url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1920&q=80')">
+                <div class="absolute inset-0 bg-primary/90"></div>
+                <div class="container-custom relative z-10">
+                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center text-white">
+                        <div class="reveal">
+                            <div class="counter text-5xl md:text-6xl font-bold text-gold-accent mb-2"
+                                 data-target="50">0</div>
+                            <p class="text-xl">Families</p>
+                        </div>
+                        <div class="reveal">
+                            <div class="counter text-5xl md:text-6xl font-bold text-gold-accent mb-2"
+                                 data-target="500">0</div>
+                            <p class="text-xl">Members</p>
+                        </div>
+                        <div class="reveal">
+                            <div class="counter text-5xl md:text-6xl font-bold text-gold-accent mb-2"
+                                 data-target="6">0</div>
+                            <p class="text-xl">Ministries</p>
+                        </div>
+                        <div class="reveal">
+                            <div class="counter text-5xl md:text-6xl font-bold text-gold-accent mb-2"
+                                 data-target="20">0</div>
+                            <p class="text-xl">Events/year</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ TESTIMONIALS ============ -->
+            <section class="section-padding surface-b">
+                <div class="container-custom">
+                    <div class="text-center mb-16 reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">
+                            Testimonials
+                        </p>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary">What our family is saying
+                            </h3>
+                    </div>
+
+                    <div class="t-slider reveal"
+                         id="tSlider">
+                        <div class="relative">
+                            <button id="tPrev"
+                                    type="button"
+                                    aria-label="Previous testimonial"
+                                    class="">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <button id="tNext"
+                                    type="button"
+                                    aria-label="Next testimonial"
+                                    class="">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                            <div class="t-viewport">
+                                <div class="t-track">
+                                    <article class="t-item">
+                                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=120&q=80"
+                                             alt="María García"
+                                             class="t-avatar"
+                                             loading="lazy">
+                                        <p class="t-text">I came to Bethlehem looking for hope and found a family that
+                                            welcomed
+                                            me with unconditional love. My life changed completely.</p>
+                                        <h4 class="t-name">María García</h4>
+                                        <span class="t-role">Member since 2020</span>
+                                    </article>
+
+                                    <article class="t-item">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&q=80"
+                                             alt="Carlos Rodríguez"
+                                             class="t-avatar"
+                                             loading="lazy">
+                                        <p class="t-text">The youth ministries have transformed my kids' lives. Now they
+                                            have a
+                                            strong foundation of faith and friends who share their values.</p>
+                                        <h4 class="t-name">Carlos Rodríguez</h4>
+                                        <span class="t-role">Member since 2018</span>
+                                    </article>
+
+                                    <article class="t-item">
+                                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&q=80"
+                                             alt="Ana Martínez"
+                                             class="t-avatar"
+                                             loading="lazy">
+                                        <p class="t-text">The church gave me the support I needed in difficult moments.
+                                            The
+                                            community walks with you through every season of life.</p>
+                                        <h4 class="t-name">Ana Martínez</h4>
+                                        <span class="t-role">Member since 2021</span>
+                                    </article>
+
+                                    <article class="t-item">
+                                        <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?w=120&q=80"
+                                             alt="Laura Pérez"
+                                             class="t-avatar"
+                                             loading="lazy">
+                                        <p class="t-text">In every service I find peace and direction. Here I learned to
+                                            trust
+                                            and grow with people who truly care about you.</p>
+                                        <h4 class="t-name">Laura Pérez</h4>
+                                        <span class="t-role">Member since 2019</span>
+                                    </article>
+
+                                    <article class="t-item">
+                                        <img src="https://images.unsplash.com/photo-1525134479668-1bee5c7c6845?w=120&q=80"
+                                             alt="José Ramírez"
+                                             class="t-avatar"
+                                             loading="lazy">
+                                        <p class="t-text">I felt welcomed from day one. The teaching is clear and
+                                            practical,
+                                            and the community is always ready to serve.</p>
+                                        <h4 class="t-name">José Ramírez</h4>
+                                        <span class="t-role">Member since 2022</span>
+                                    </article>
+
+                                    <article class="t-item">
+                                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=120&q=80"
+                                             alt="Sofía Torres"
+                                             class="t-avatar"
+                                             loading="lazy">
+                                        <p class="t-text">Small groups helped me connect and strengthen my faith. Today
+                                            I
+                                            have
+                                            friends who encourage me to keep moving forward.</p>
+                                        <h4 class="t-name">Sofía Torres</h4>
+                                        <span class="t-role">Member since 2021</span>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="t-dots"
+                             id="tDots"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ GALLERY ============ -->
+            <section class="section-padding bg-soft-gray">
+                <div class="container-custom">
+                    <div class="text-center mb-16 reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">Our Life
+                        </p>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary">Moments Gallery</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Foto 1 -->
+                        <div class="reveal relative group overflow-hidden rounded-xl">
+                            <img src="assets/img/moments/img1.png"
+                                 alt="Sunday service"
+                                 class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                                 loading="lazy">
+                            <div
+                                 class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <button class="expand-btn opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-gray-800 hover:bg-white"
+                                        type="button"
+                                        aria-label="Expand image"
+                                        data-img="assets/img/moments/img1.png">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Foto 2 -->
+                        <div class="reveal relative group overflow-hidden rounded-xl">
+                            <img src="assets/img/moments/img2.png"
+                                 alt="Open Bible"
+                                 class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                                 loading="lazy">
+                            <div
+                                 class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <button class="expand-btn opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-gray-800 hover:bg-white"
+                                        type="button"
+                                        aria-label="Expand image"
+                                        data-img="assets/img/moments/img2.png">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Foto 3 -->
+                        <div class="reveal relative group overflow-hidden rounded-xl">
+                            <img src="assets/img/moments/img3.png"
+                                 alt="Youth group"
+                                 class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                                 loading="lazy">
+                            <div
+                                 class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <button class="expand-btn opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-gray-800 hover:bg-white"
+                                        type="button"
+                                        aria-label="Expand image"
+                                        data-img="assets/img/moments/img3.png">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Foto 4 -->
+                        <div class="reveal relative group overflow-hidden rounded-xl">
+                            <img src="assets/img/moments/img4.png"
+                                 alt="Community"
+                                 class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                                 loading="lazy">
+                            <div
+                                 class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <button class="expand-btn opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-gray-800 hover:bg-white"
+                                        type="button"
+                                        aria-label="Expand image"
+                                        data-img="assets/img/moments/img4.png">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Foto 5 -->
+                        <div class="reveal relative group overflow-hidden rounded-xl">
+                            <img src="assets/img/moments/img5.png"
+                                 alt="Worship concert"
+                                 class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                                 loading="lazy">
+                            <div
+                                 class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <button class="expand-btn opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-gray-800 hover:bg-white"
+                                        type="button"
+                                        aria-label="Expand image"
+                                        data-img="assets/img/moments/img5.png">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Foto 6 -->
+                        <div class="reveal relative group overflow-hidden rounded-xl">
+                            <img src="assets/img/moments/img6.png"
+                                 alt="Community service"
+                                 class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                                 loading="lazy">
+                            <div
+                                 class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <button class="expand-btn opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-gray-800 hover:bg-white"
+                                        type="button"
+                                        aria-label="Expand image"
+                                        data-img="assets/img/moments/img6.png">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Foto 7 -->
+                        <div class="reveal relative group overflow-hidden rounded-xl">
+                            <img src="assets/img/moments/img7.png"
+                                 alt="Conference"
+                                 class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                                 loading="lazy">
+                            <div
+                                 class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <button class="expand-btn opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-gray-800 hover:bg-white"
+                                        type="button"
+                                        aria-label="Expand image"
+                                        data-img="assets/img/moments/img7.png">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Foto 8 -->
+                        <div class="reveal relative group overflow-hidden rounded-xl">
+                            <img src="assets/img/moments/img8.png"
+                                 alt="Camp"
+                                 class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                                 loading="lazy">
+                            <div
+                                 class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <button class="expand-btn opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-gray-800 hover:bg-white"
+                                        type="button"
+                                        aria-label="Expand image"
+                                        data-img="assets/img/moments/img8.png">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Foto 9 -->
+                        <div class="reveal relative group overflow-hidden rounded-xl">
+                            <img src="assets/img/moments/img9.png"
+                                 alt="Gathering"
+                                 class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-500"
+                                 loading="lazy">
+                            <div
+                                 class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
+                                <button class="expand-btn opacity-0 group-hover:opacity-100 transition-opacity duration-300 w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-gray-800 hover:bg-white"
+                                        type="button"
+                                        aria-label="Expand image"
+                                        data-img="assets/img/moments/img9.png">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ FINAL CTA ============ -->
+            <section
+                     class="section-padding bg-gradient-to-br from-primary to-deep-navy text-white relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10">
+                    <div
+                         class="absolute top-10 left-10 w-72 h-72 bg-gold-accent rounded-full filter blur-3xl animate-float">
+                    </div>
+                    <div class="absolute bottom-10 right-10 w-96 h-96 bg-sky-blue rounded-full filter blur-3xl animate-float"
+                         style="animation-delay: -3s;"></div>
+                </div>
+
+                <div class="container-custom relative z-10 text-center">
+                    <div class="reveal max-w-4xl mx-auto">
+                        <h2 class="font-playfair text-4xl md:text-6xl font-bold mb-6">Ready to visit us?</h2>
+                        <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+                            Our doors are always open. We look forward to welcoming you as part of this family.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="horarios.html"
+                               class="btn-primary inline-block">View Service Times</a>
+                            <a href="contacto.html"
+                               class="btn-secondary inline-block">Get Directions</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ============ FOOTER ============ -->
+        <footer class="bg-primary text-white pt-16 pb-8 text-center md:text-left">
+            <div class="container-custom">
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                    <!-- Column 1 -->
+                    <div>
+                        <div class="flex items-center justify-center md:justify-start gap-3 mb-6">
+                            <div class="w-12 h-12 bg-gradient-to-br  rounded-full flex items-center justify-center">
+                                <img src="assets/img/logo.png"
+                                     alt="Bethlehem Church logo"
+                                     width="48"
+                                     height="48">
+                            </div>
+                            <div>
+                                <h4 class="font-playfair text-xl font-bold">Bethlehem</h4>
+                                <p class="text-xs text-gray-400">Church</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-400 mb-6">A place where faith becomes family. Growing together in love for
+                            God and for others.</p>
+                        <div class="flex gap-4 justify-center md:justify-start">
+                            <a href="https://www.facebook.com/bethlehemreidsville"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Facebook"
+                               class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-gold-accent transition-colors">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.youtube.com/@bethlehemumcreidsville6639"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="YouTube"
+                               class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-gold-accent transition-colors">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Quick Links</h5>
+                        <ul class="space-y-3">
+                            <li><a href="index.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Home</a></li>
+                            <li><a href="quienes-somos.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">About Us</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Ministries</a></li>
+                            <li><a href="horarios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Service Times</a></li>
+                            <li><a href="contacto.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Contact</a></li>
+                            <li><a href="privacy.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Privacy Policy</a>
+                            </li>
+                            <li><a href="terms.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Terms of Use</a></li>
+                            <li><a href="cookies.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Cookies Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Ministries</h5>
+                        <ul class="space-y-3">
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Youth</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Kids</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Women</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Men</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Worship</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Contact</h5>
+                        <ul class="space-y-4">
+                            <li class="flex items-start justify-center md:justify-start gap-3">
+                                <i class="fas fa-map-marker-alt text-gold-accent mt-1"></i>
+                                <span class="text-gray-400">1891 Bethlehem Church Rd<br>Reidsville, NC 27320</span>
+                            </li>
+                            <li class="flex items-center justify-center md:justify-start gap-3">
+                                <i class="fas fa-phone text-gold-accent"></i>
+                                <span class="text-gray-400">+1 (336) 623-4072</span>
+                            </li>
+                            <li class="flex items-center justify-center md:justify-start gap-3">
+                                <i class="fas fa-envelope text-gold-accent"></i>
+                                <span class="text-gray-400">info@bethlehemchurch.org</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="border-t border-secondary pt-8 text-center">
+                    <p class="text-gray-500">&copy; 2026 Bethlehem Church. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- ============ IMAGE MODAL ============ -->
+        <div id="image-modal"
+             class="fixed inset-0 z-[100] hidden items-center justify-center opacity-0 transition-opacity duration-300">
+            <div id="image-modal-backdrop"
+                 class="absolute inset-0 bg-black/40 backdrop-blur-[2px]"></div>
+            <div id="image-modal-panel"
+                 role="dialog"
+                 aria-modal="true"
+                 aria-label="Image viewer"
+                 class="relative w-[min(92vw,1100px)] max-h-[90vh] flex flex-col gap-3 p-3 md:p-4 bg-white/10 border border-white/20 rounded-2xl shadow-2xl backdrop-blur-md opacity-0 scale-[0.98] translate-y-2 transition-all duration-300">
+                <div class="flex items-center justify-between px-2">
+                    <span id="modal-counter"
+                          class="text-white/80 text-sm font-medium"></span>
+                    <button id="close-modal"
+                            type="button"
+                            aria-label="Close"
+                            class="w-11 h-11 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white text-xl transition-colors">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="relative flex-1 min-h-0 rounded-xl overflow-hidden bg-black/25">
+                    <button id="prev-image"
+                            type="button"
+                            aria-label="Previous image"
+                            class="absolute left-3 top-1/2 -translate-y-1/2 w-11 h-11 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white text-xl transition-colors">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button id="next-image"
+                            type="button"
+                            aria-label="Next image"
+                            class="absolute right-3 top-1/2 -translate-y-1/2 w-11 h-11 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white text-xl transition-colors">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <img id="modal-image"
+                         src=""
+                         alt="Expanded image"
+                         class="w-full h-full object-contain">
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ FLOATING BUTTONS ============ -->
+        <!-- Scroll to Top -->
+        <button id="scroll-top-btn"
+                type="button"
+                aria-label="Back to top"
+                class="fixed bottom-6 right-6 w-14 h-14 bg-gold-accent hover:bg-warm-accent text-white rounded-full shadow-2xl flex items-center justify-center text-xl z-50 transition-all opacity-0 invisible">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+        <!-- JavaScript -->
+        <script src="./js/main.js"></script>
+    </body>
+
+</html>

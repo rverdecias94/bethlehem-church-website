@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1.0">
+        <title>Service Times - Bethlehem Church</title>
+        <meta name="description"
+              content="Service times and weekly activities at Bethlehem Church. Sunday worship, Bible study, prayer nights, youth services, and more.">
+
+        <!-- Open Graph / Social Media -->
+        <meta property="og:title"
+              content="Service Times - Bethlehem Church">
+        <meta property="og:description"
+              content="Our weekly gatherings and services">
+        <meta property="og:type"
+              content="website">
+        <meta property="og:url"
+              content="https://bethlehemchurch.org/horarios">
+        <meta property="og:image"
+              content="https://bethlehemchurch.org/assets/img/hero.png">
+        <meta property="og:locale"
+              content="en_US">
+
+        <!-- Google Fonts -->
+        <link rel="preconnect"
+              href="https://fonts.googleapis.com">
+        <link rel="preconnect"
+              href="https://fonts.gstatic.com"
+              crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nunito+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+              rel="stylesheet">
+
+        <!-- Font Awesome -->
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <!-- TailwindCSS -->
+        <link href="./css/main.css"
+              rel="stylesheet">
+    </head>
+
+    <body class="font-inter text-gray-800 bg-soft-gray">
+        <a class="skip-link"
+           href="#main-content">Skip to content</a>
+        <!-- ============ TOPBAR ============ -->
+        <div class="bg-primary text-white py-2">
+            <div class="container-custom">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-3">
+                    <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center md:justify-start gap-2 sm:gap-4 text-sm w-full md:w-auto">
+                        <a href="tel:+13366234072"
+                           class="flex items-center gap-2 hover:text-gold-accent transition-colors">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (336) 623-4072</span>
+                        </a>
+                        <a href="mailto:info@bethlehemchurch.org"
+                           class="flex items-center gap-2 hover:text-gold-accent transition-colors">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@bethlehemchurch.org</span>
+                        </a>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-center gap-3 w-full md:w-auto">
+                        <div class="flex gap-3 justify-center">
+                            <a href="https://www.facebook.com/bethlehemreidsville"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Facebook"
+                               class="hover:text-gold-accent transition-colors"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.youtube.com/@bethlehemumcreidsville6639"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="YouTube"
+                               class="hover:text-gold-accent transition-colors"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ NAVBAR ============ -->
+        <nav id="navbar"
+             aria-label="Primary navigation"
+             class="sticky top-0 w-full z-50 transition-all duration-300 navbar-glass py-3">
+            <div class="container-custom">
+                <div class="flex justify-between items-center">
+                    <a href="index.html"
+                       class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-gradient-to-br  rounded-full flex items-center justify-center">
+                            <img src="assets/img/logo.png"
+                                 alt="Bethlehem Church logo"
+                                 width="48"
+                                 height="48">
+                        </div>
+                        <div class="block leading-tight">
+                            <p class="font-playfair text-base sm:text-xl font-bold text-gray-900">Bethlehem</p>
+                            <p class="text-[10px] sm:text-xs text-gray-600">Church</p>
+                        </div>
+                    </a>
+
+                    <!-- Desktop Menu -->
+                    <div class="hidden lg:flex items-center gap-8">
+                        <a href="index.html"
+                           class="nav-link font-medium">Home</a>
+                        <a href="quienes-somos.html"
+                           class="nav-link font-medium">About Us</a>
+                        <a href="ministerios.html"
+                           class="nav-link font-medium">Ministries</a>
+                        <a href="horarios.html"
+                           class="nav-link font-medium text-gold-accent">Service Times</a>
+                        <a href="contacto.html"
+                           class="nav-link font-medium">Contact</a>
+                        <a href="contacto.html"
+                           class="btn-primary">Visit Us</a>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn"
+                            class="lg:hidden text-2xl text-gray-800"
+                            type="button"
+                            aria-label="Open menu"
+                            aria-controls="mobile-menu"
+                            aria-expanded="false">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile menu overlay -->
+        <div id="mobile-overlay"
+             aria-hidden="true"
+             class="fixed inset-0 bg-black/50 backdrop-blur-sm z-40 hidden opacity-0 transition-opacity duration-300">
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+             role="dialog"
+             aria-modal="true"
+             aria-label="Menu"
+             aria-hidden="true"
+             class="fixed top-0 left-0 h-full w-4/5 max-w-xs bg-white z-50 transform -translate-x-full transition-transform duration-300 lg:hidden">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-8">
+                    <div class="flex items-center gap-3">
+                        <div
+                             class="w-10 h-10 bg-gradient-to-br from-gold-accent to-warm-accent rounded-full flex items-center justify-center">
+                            <img src="assets/img/logo.png"
+                                 alt="Bethlehem Church logo"
+                                 width="28"
+                                 height="28"
+                                 class="w-7 h-7">
+                        </div>
+                        <span class="font-playfair text-lg font-bold">Bethlehem</span>
+                    </div>
+                    <button id="close-menu-btn"
+                            class="text-2xl text-gray-600 hover:text-gray-900"
+                            type="button"
+                            aria-label="Close menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <a href="index.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Home</a>
+                    <a href="quienes-somos.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">About
+                        Us</a>
+                    <a href="ministerios.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Ministries</a>
+                    <a href="horarios.html"
+                       class="block py-3 px-4 text-lg text-gold-accent bg-soft-gray rounded-lg transition-colors">Service
+                        Times</a>
+                    <a href="contacto.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Contact</a>
+                    <a href="contacto.html"
+                       class="btn-primary inline-block text-center mt-4 py-3">Visit Us</a>
+                </div>
+            </div>
+        </div>
+
+        <main id="main-content">
+            <!-- ============ PAGE HEADER ============ -->
+            <section class="relative pt-20 md:pt-24 pb-20 bg-primary text-white">
+                <div class="container-custom relative z-10 text-center">
+                    <div class="reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">When We
+                            Gather
+                        </p>
+                        <h1 class="font-playfair text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-gold-accent to-warm-accent bg-clip-text text-transparent">
+                            Service Times</h1>
+                        <p class="text-xl text-gray-300 max-w-3xl mx-auto">All our weekly gatherings. We welcome you
+                            with
+                            open arms.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SVG Divider -->
+            <svg class="w-full h-20 -mt-1 bg-soft-gray"
+                 viewBox="0 0 1440 100"
+                 preserveAspectRatio="none">
+                <path fill="#F8FAFC"
+                      d="M0,0L1440,100L1440,0L0,0Z"></path>
+            </svg>
+
+            <!-- ============ MAIN SERVICES ============ -->
+            <section class="section-padding bg-soft-gray">
+                <div class="container-custom">
+                    <div class="text-center mb-16 reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">Weekly
+                            Services</p>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary">Our Gatherings</h2>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                        <!-- Sunday Worship Service -->
+                        <div class="reveal bg-white rounded-3xl shadow-xl overflow-hidden card-hover">
+                            <div class="bg-gradient-to-r from-primary to-deep-navy p-8 text-white">
+                                <div class="flex items-start justify-between">
+                                    <div>
+                                        <div
+                                             class="w-16 h-16 bg-gold-accent rounded-2xl flex items-center justify-center mb-4">
+                                            <i class="fas fa-church text-3xl"></i>
+                                        </div>
+                                        <h3 class="font-playfair text-2xl font-bold mb-2">Sunday Worship Service</h3>
+                                        <p class="text-gray-300">Sunday main service</p>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="text-5xl font-bold text-gold-accent">SU</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <div class="space-y-4 mb-6">
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-clock text-gold-accent text-xl w-8"></i>
+                                        <div>
+                                            <span class="font-semibold">First service:</span> 9:00 AM - 10:30 AM
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-clock text-gold-accent text-xl w-8"></i>
+                                        <div>
+                                            <span class="font-semibold">Second service:</span> 11:00 AM - 12:30 PM
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-map-marker-alt text-gold-accent text-xl w-8"></i>
+                                        <span>Main Sanctuary</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 mb-6">Our main worship and preaching service. Includes a kids
+                                    program
+                                    for all ages.</p>
+                                <a href="assets/calendar/sunday-worship.ics"
+                                   download
+                                   class="btn-primary inline-block w-full text-center">
+                                    <i class="fas fa-calendar-plus mr-2"></i>Add to Calendar
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Bible Study -->
+                        <div class="reveal bg-white rounded-3xl shadow-xl overflow-hidden card-hover">
+                            <div class="bg-gradient-to-r from-sky-blue to-blue-700 p-8 text-white">
+                                <div class="flex items-start justify-between">
+                                    <div>
+                                        <div
+                                             class="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mb-4">
+                                            <i class="fas fa-book-bible text-3xl"></i>
+                                        </div>
+                                        <h3 class="font-playfair text-2xl font-bold mb-2">Bible Study</h3>
+                                        <p class="text-blue-100">Family Bible Study</p>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="text-5xl font-bold text-white/80">WE</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <div class="space-y-4 mb-6">
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-clock text-gold-accent text-xl w-8"></i>
+                                        <div>
+                                            <span class="font-semibold">Time:</span> 7:00 PM - 8:30 PM
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-users text-gold-accent text-xl w-8"></i>
+                                        <span>Small groups in homes and sanctuary</span>
+                                    </div>
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-coffee text-gold-accent text-xl w-8"></i>
+                                        <span>Fellowship and refreshments included</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 mb-6">We go deeper into God's Word through an interactive study
+                                    with
+                                    practical application for everyday life.</p>
+                                <a href="assets/calendar/bible-study.ics"
+                                   download
+                                   class="btn-primary inline-block w-full text-center">
+                                    <i class="fas fa-calendar-plus mr-2"></i>Add to Calendar
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Prayer Night -->
+                        <div class="reveal bg-white rounded-3xl shadow-xl overflow-hidden card-hover">
+                            <div class="bg-gradient-to-r from-purple-600 to-purple-900 p-8 text-white">
+                                <div class="flex items-start justify-between">
+                                    <div>
+                                        <div
+                                             class="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mb-4">
+                                            <i class="fas fa-hands-praying text-3xl"></i>
+                                        </div>
+                                        <h3 class="font-playfair text-2xl font-bold mb-2">Prayer Night</h3>
+                                        <p class="text-purple-100">Prayer and fasting</p>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="text-5xl font-bold text-white/80">FR</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <div class="space-y-4 mb-6">
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-clock text-gold-accent text-xl w-8"></i>
+                                        <div>
+                                            <span class="font-semibold">First Friday:</span> 6:00 AM - 8:00 AM
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-fire text-gold-accent text-xl w-8"></i>
+                                        <span>Vigil and worship</span>
+                                    </div>
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-heart text-gold-accent text-xl w-8"></i>
+                                        <span>Intercession for the nation</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 mb-6">A special time dedicated to corporate prayer. Continental
+                                    breakfast included.</p>
+                                <a href="assets/calendar/prayer-night.ics"
+                                   download
+                                   class="btn-primary inline-block w-full text-center">
+                                    <i class="fas fa-calendar-plus mr-2"></i>Add to Calendar
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Youth Service -->
+                        <div class="reveal bg-white rounded-3xl shadow-xl overflow-hidden card-hover">
+                            <div class="bg-gradient-to-r from-emerald-500 to-teal-700 p-8 text-white">
+                                <div class="flex items-start justify-between">
+                                    <div>
+                                        <div
+                                             class="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mb-4">
+                                            <i class="fas fa-users text-3xl"></i>
+                                        </div>
+                                        <h3 class="font-playfair text-2xl font-bold mb-2">Youth Service</h3>
+                                        <p class="text-emerald-100">Youth gathering</p>
+                                    </div>
+                                    <div class="text-right">
+                                        <div class="text-5xl font-bold text-white/80">SA</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <div class="space-y-4 mb-6">
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-clock text-gold-accent text-xl w-8"></i>
+                                        <div>
+                                            <span class="font-semibold">Every Saturday:</span> 7:00 PM - 10:00 PM
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-music text-gold-accent text-xl w-8"></i>
+                                        <span>Contemporary worship</span>
+                                    </div>
+                                    <div class="flex items-center gap-4">
+                                        <i class="fas fa-pizza-slice text-gold-accent text-xl w-8"></i>
+                                        <span>Snacks and games included</span>
+                                    </div>
+                                </div>
+                                <p class="text-gray-600 mb-6">A gathering designed for ages 13–25. Friends, music, and a
+                                    relevant message.</p>
+                                <a href="assets/calendar/youth-service.ics"
+                                   download
+                                   class="btn-primary inline-block w-full text-center">
+                                    <i class="fas fa-calendar-plus mr-2"></i>Add to Calendar
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ OTHER ACTIVITIES ============ -->
+            <section class="section-padding surface-a">
+                <div class="container-custom">
+                    <div class="text-center mb-16 reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">More
+                            Activities</p>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary">All Ministries</h2>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                        <!-- Actividad 1 -->
+                        <div class="reveal bg-soft-gray p-6 rounded-2xl hover:shadow-xl transition-shadow">
+                            <div class="flex items-start gap-4">
+                                <div
+                                     class="w-14 h-14 bg-gradient-to-br from-pink-500 to-rose-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-female text-white text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-playfair text-xl font-bold mb-1">Women of Faith</h4>
+                                    <p class="text-gold-accent font-semibold mb-2">2nd Saturday 10:00 AM</p>
+                                    <p class="text-gray-600 text-sm">A monthly women's gathering with teaching and
+                                        fellowship.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actividad 2 -->
+                        <div class="reveal bg-soft-gray p-6 rounded-2xl hover:shadow-xl transition-shadow">
+                            <div class="flex items-start gap-4">
+                                <div
+                                     class="w-14 h-14 bg-gradient-to-br from-blue-600 to-slate-800 rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-male text-white text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-playfair text-xl font-bold mb-1">Men of Valor</h4>
+                                    <p class="text-gold-accent font-semibold mb-2">1st Saturday 8:00 AM</p>
+                                    <p class="text-gray-600 text-sm">Breakfast and challenges for men who want to lead.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actividad 3 -->
+                        <div class="reveal bg-soft-gray p-6 rounded-2xl hover:shadow-xl transition-shadow">
+                            <div class="flex items-start gap-4">
+                                <div
+                                     class="w-14 h-14 bg-gradient-to-br from-orange-500 to-red-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-child text-white text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-playfair text-xl font-bold mb-1">Kids Church</h4>
+                                    <p class="text-gold-accent font-semibold mb-2">Every Sunday</p>
+                                    <p class="text-gray-600 text-sm">Kids program during the main services.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actividad 4 -->
+                        <div class="reveal bg-soft-gray p-6 rounded-2xl hover:shadow-xl transition-shadow">
+                            <div class="flex items-start gap-4">
+                                <div
+                                     class="w-14 h-14 bg-gradient-to-br from-violet-500 to-purple-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-music text-white text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-playfair text-xl font-bold mb-1">Worship Rehearsal</h4>
+                                    <p class="text-gold-accent font-semibold mb-2">Thursdays 7:00 PM</p>
+                                    <p class="text-gray-600 text-sm">Worship team and arts rehearsal.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actividad 5 -->
+                        <div class="reveal bg-soft-gray p-6 rounded-2xl hover:shadow-xl transition-shadow">
+                            <div class="flex items-start gap-4">
+                                <div
+                                     class="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-700 rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-hands text-white text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-playfair text-xl font-bold mb-1">Community Outreach</h4>
+                                    <p class="text-gold-accent font-semibold mb-2">3rd Saturday 9:00 AM</p>
+                                    <p class="text-gray-600 text-sm">Community outreach and food distribution.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Actividad 6 -->
+                        <div class="reveal bg-soft-gray p-6 rounded-2xl hover:shadow-xl transition-shadow">
+                            <div class="flex items-start gap-4">
+                                <div
+                                     class="w-14 h-14 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-xl flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-cross text-white text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-playfair text-xl font-bold mb-1">Street Evangelism</h4>
+                                    <p class="text-gold-accent font-semibold mb-2">Every other week</p>
+                                    <p class="text-gray-600 text-sm">Bringing the Gospel to the streets of the city.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ SPECIAL EVENTS ============ -->
+            <section class="section-padding bg-cream">
+                <div class="container-custom">
+                    <div class="text-center mb-16 reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">Coming Up
+                        </p>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary">Special Events</h2>
+                    </div>
+
+                    <div class="max-w-4xl mx-auto">
+                        <!-- Evento 1 -->
+                        <div class="reveal bg-white rounded-2xl shadow-xl overflow-hidden mb-8 card-hover">
+                            <div class="md:flex">
+                                <div
+                                     class="md:w-1/4 bg-gold-accent p-8 text-white text-center flex items-center justify-center">
+                                    <div>
+                                        <div class="text-5xl font-bold">15</div>
+                                        <div class="text-xl uppercase">Jun</div>
+                                    </div>
+                                </div>
+                                <div class="md:w-3/4 p-8">
+                                    <span
+                                          class="bg-gold-accent/10 text-gold-accent px-3 py-1 rounded-full text-sm font-semibold">Conference</span>
+                                    <h3 class="font-playfair text-2xl font-bold mt-3 mb-2">Women of Purpose 2026</h3>
+                                    <p class="text-gray-600 mb-4">A special conference for all women with national and
+                                        international guests. Don't miss it.</p>
+                                    <div class="flex flex-wrap gap-4 text-sm text-gray-500">
+                                        <span><i class="fas fa-clock mr-2"></i>9:00 AM - 6:00 PM</span>
+                                        <span><i class="fas fa-location-dot mr-2"></i>Main Auditorium</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Evento 2 -->
+                        <div class="reveal bg-white rounded-2xl shadow-xl overflow-hidden mb-8 card-hover">
+                            <div class="md:flex">
+                                <div
+                                     class="md:w-1/4 bg-sky-blue p-8 text-white text-center flex items-center justify-center">
+                                    <div>
+                                        <div class="text-5xl font-bold">22</div>
+                                        <div class="text-xl uppercase">Jul</div>
+                                    </div>
+                                </div>
+                                <div class="md:w-3/4 p-8">
+                                    <span
+                                          class="bg-sky-blue/10 text-sky-blue px-3 py-1 rounded-full text-sm font-semibold">Camp</span>
+                                    <h3 class="font-playfair text-2xl font-bold mt-3 mb-2">Youth Summer Camp</h3>
+                                    <p class="text-gray-600 mb-4">An unforgettable week in the mountains for ages 13–25.
+                                        Limited spots available.</p>
+                                    <div class="flex flex-wrap gap-4 text-sm text-gray-500">
+                                        <span><i class="fas fa-clock mr-2"></i>Full week</span>
+                                        <span><i class="fas fa-location-dot mr-2"></i>Blue Ridge Camp</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Evento 3 -->
+                        <div class="reveal bg-white rounded-2xl shadow-xl overflow-hidden card-hover">
+                            <div class="md:flex">
+                                <div
+                                     class="md:w-1/4 bg-emerald-600 p-8 text-white text-center flex items-center justify-center">
+                                    <div>
+                                        <div class="text-5xl font-bold">05</div>
+                                        <div class="text-xl uppercase">Aug</div>
+                                    </div>
+                                </div>
+                                <div class="md:w-3/4 p-8">
+                                    <span
+                                          class="bg-emerald-600/10 text-emerald-600 px-3 py-1 rounded-full text-sm font-semibold">Day
+                                        of Service</span>
+                                    <h3 class="font-playfair text-2xl font-bold mt-3 mb-2">Community Service</h3>
+                                    <p class="text-gray-600 mb-4">The whole team going out to serve our city. Cleanup,
+                                        support, and more.</p>
+                                    <div class="flex flex-wrap gap-4 text-sm text-gray-500">
+                                        <span><i class="fas fa-clock mr-2"></i>8:00 AM - 2:00 PM</span>
+                                        <span><i class="fas fa-location-dot mr-2"></i>Reidsville Community Center</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ CTA ============ -->
+            <section class="section-padding bg-gradient-to-br from-primary to-deep-navy text-white">
+                <div class="container-custom text-center">
+                    <div class="reveal max-w-3xl mx-auto">
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-6">Is this your first time?</h2>
+                        <p class="text-xl text-gray-300 mb-10">
+                            We'd love to meet you. Come visit us - you'll feel like family from the moment you arrive.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <a href="contacto.html"
+                               class="btn-primary inline-block">Get Directions</a>
+                            <a href="contacto.html#faq"
+                               class="btn-secondary inline-block">FAQs</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ FOOTER ============ -->
+        </main>
+
+        <footer class="bg-primary text-white pt-16 pb-8 text-center md:text-left">
+            <div class="container-custom">
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                    <!-- Column 1 -->
+                    <div>
+                        <div class="flex items-center justify-center md:justify-start gap-3 mb-6">
+                            <div class="w-12 h-12 bg-gradient-to-br  rounded-full flex items-center justify-center">
+                                <img src="assets/img/logo.png"
+                                     alt="Bethlehem Church logo"
+                                     width="48"
+                                     height="48">
+                            </div>
+                            <div>
+                                <h4 class="font-playfair text-xl font-bold">Bethlehem</h4>
+                                <p class="text-xs text-gray-400">Church</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-400 mb-6">A place where faith becomes family. Growing together in love for
+                            God and for others.</p>
+                        <div class="flex gap-4 justify-center md:justify-start">
+                            <a href="https://www.facebook.com/bethlehemreidsville"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Facebook"
+                               class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-gold-accent transition-colors">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.youtube.com/@bethlehemumcreidsville6639"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="YouTube"
+                               class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-gold-accent transition-colors">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Quick Links</h5>
+                        <ul class="space-y-3">
+                            <li><a href="index.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Home</a></li>
+                            <li><a href="quienes-somos.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">About Us</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Ministries</a></li>
+                            <li><a href="horarios.html"
+                                   class="text-gold-accent">Service Times</a></li>
+                            <li><a href="contacto.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Contact</a></li>
+                            <li><a href="privacy.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Privacy Policy</a>
+                            </li>
+                            <li><a href="terms.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Terms of Use</a></li>
+                            <li><a href="cookies.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Cookies Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Ministries</h5>
+                        <ul class="space-y-3">
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Youth</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Kids</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Women</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Men</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Worship</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Contact</h5>
+                        <ul class="space-y-4">
+                            <li class="flex items-start justify-center md:justify-start gap-3">
+                                <i class="fas fa-map-marker-alt text-gold-accent mt-1"></i>
+                                <span class="text-gray-400">1891 Bethlehem Church Rd<br>Reidsville, NC 27320</span>
+                            </li>
+                            <li class="flex items-center justify-center md:justify-start gap-3">
+                                <i class="fas fa-phone text-gold-accent"></i>
+                                <span class="text-gray-400">+1 (336) 623-4072</span>
+                            </li>
+                            <li class="flex items-center justify-center md:justify-start gap-3">
+                                <i class="fas fa-envelope text-gold-accent"></i>
+                                <span class="text-gray-400">info@bethlehemchurch.org</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="border-t border-secondary pt-8 text-center">
+                    <p class="text-gray-500">&copy; 2026 Bethlehem Church. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- ============ FLOATING BUTTONS ============ -->
+        <!-- Scroll to Top -->
+        <button id="scroll-top-btn"
+                class="fixed bottom-6 left-6 w-14 h-14 bg-gold-accent hover:bg-warm-accent text-white rounded-full shadow-2xl flex items-center justify-center text-xl z-50 transition-all opacity-0 invisible"
+                type="button"
+                aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+        <!-- JavaScript -->
+        <script src="./js/main.js"></script>
+    </body>
+
+</html>

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bethlehem Church//Website//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sunday-worship@bethlehemchurch.org
+DTSTAMP:20260518T000000Z
+SUMMARY:Sunday Worship Service
+DESCRIPTION:Sunday Worship Service at Bethlehem Church. Services at 9:00 AM and 11:00 AM.
+LOCATION:Bethlehem Church\, 1891 Bethlehem Church Rd\, Reidsville\, NC 27320
+DTSTART;TZID=America/New_York:20260524T090000
+DTEND;TZID=America/New_York:20260524T103000
+RRULE:FREQ=WEEKLY;BYDAY=SU
+END:VEVENT
+END:VCALENDAR

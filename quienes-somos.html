@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1.0">
+        <title>About Us - Bethlehem Church</title>
+        <meta name="description"
+              content="Learn the story, mission, and vision of Bethlehem Church. A community of faith transforming lives since 1985.">
+
+        <!-- Open Graph / Social Media -->
+        <meta property="og:title"
+              content="About Us - Bethlehem Church">
+        <meta property="og:description"
+              content="Learn our story and the pillars that guide us">
+        <meta property="og:type"
+              content="website">
+        <meta property="og:url"
+              content="https://bethlehemchurch.org/quienes-somos">
+        <meta property="og:image"
+              content="https://bethlehemchurch.org/assets/img/hero.png">
+        <meta property="og:locale"
+              content="en_US">
+
+        <!-- Google Fonts -->
+        <link rel="preconnect"
+              href="https://fonts.googleapis.com">
+        <link rel="preconnect"
+              href="https://fonts.gstatic.com"
+              crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nunito+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+              rel="stylesheet">
+
+        <!-- Font Awesome -->
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <!-- TailwindCSS -->
+        <link href="./css/main.css"
+              rel="stylesheet">
+    </head>
+
+    <body class="font-inter text-gray-800 bg-soft-gray">
+        <a class="skip-link"
+           href="#main-content">Skip to content</a>
+        <!-- ============ TOPBAR ============ -->
+        <div class="bg-primary text-white py-2">
+            <div class="container-custom">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-3">
+                    <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center md:justify-start gap-2 sm:gap-4 text-sm w-full md:w-auto">
+                        <a href="tel:+13366234072"
+                           class="flex items-center gap-2 hover:text-gold-accent transition-colors">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (336) 623-4072</span>
+                        </a>
+                        <a href="mailto:info@bethlehemchurch.org"
+                           class="flex items-center gap-2 hover:text-gold-accent transition-colors">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@bethlehemchurch.org</span>
+                        </a>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-center gap-3 w-full md:w-auto">
+                        <div class="flex gap-3 justify-center">
+                            <a href="https://www.facebook.com/bethlehemreidsville"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Facebook"
+                               class="hover:text-gold-accent transition-colors"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.youtube.com/@bethlehemumcreidsville6639"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="YouTube"
+                               class="hover:text-gold-accent transition-colors"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ NAVBAR ============ -->
+        <nav id="navbar"
+             aria-label="Primary navigation"
+             class="sticky top-0 w-full z-50 transition-all duration-300 navbar-glass py-3">
+            <div class="container-custom">
+                <div class="flex justify-between items-center">
+                    <a href="index.html"
+                       class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-gradient-to-br rounded-full flex items-center justify-center">
+                            <img src="assets/img/logo.png"
+                                 alt="Bethlehem Church logo"
+                                 width="48"
+                                 height="48">
+                        </div>
+                        <div class="block leading-tight">
+                            <p class="font-playfair text-base sm:text-xl font-bold text-gray-900">Bethlehem</p>
+                            <p class="text-[10px] sm:text-xs text-gray-600">Church</p>
+                        </div>
+                    </a>
+
+                    <!-- Desktop Menu -->
+                    <div class="hidden lg:flex items-center gap-8">
+                        <a href="index.html"
+                           class="nav-link font-medium">Home</a>
+                        <a href="quienes-somos.html"
+                           class="nav-link font-medium text-gold-accent">About Us</a>
+                        <a href="ministerios.html"
+                           class="nav-link font-medium">Ministries</a>
+                        <a href="horarios.html"
+                           class="nav-link font-medium">Service Times</a>
+                        <a href="contacto.html"
+                           class="nav-link font-medium">Contact</a>
+                        <a href="contacto.html"
+                           class="btn-primary">Visit Us</a>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn"
+                            class="lg:hidden text-2xl text-gray-800"
+                            type="button"
+                            aria-label="Open menu"
+                            aria-controls="mobile-menu"
+                            aria-expanded="false">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile menu overlay -->
+        <div id="mobile-overlay"
+             aria-hidden="true"
+             class="fixed inset-0 bg-black/50 backdrop-blur-sm z-40 hidden opacity-0 transition-opacity duration-300">
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+             role="dialog"
+             aria-modal="true"
+             aria-label="Menu"
+             aria-hidden="true"
+             class="fixed top-0 left-0 h-full w-4/5 max-w-xs bg-white z-50 transform -translate-x-full transition-transform duration-300 lg:hidden">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-8">
+                    <div class="flex items-center gap-3">
+                        <div
+                             class="w-10 h-10 bg-gradient-to-br from-gold-accent to-warm-accent rounded-full flex items-center justify-center">
+                            <img src="assets/img/logo.png"
+                                 alt="Bethlehem Church logo"
+                                 width="28"
+                                 height="28"
+                                 class="w-7 h-7">
+                        </div>
+                        <span class="font-playfair text-lg font-bold">Bethlehem</span>
+                    </div>
+                    <button id="close-menu-btn"
+                            class="text-2xl text-gray-600 hover:text-gray-900"
+                            type="button"
+                            aria-label="Close menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <a href="index.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Home</a>
+                    <a href="quienes-somos.html"
+                       class="block py-3 px-4 text-lg text-gold-accent bg-soft-gray rounded-lg transition-colors">About
+                        Us</a>
+                    <a href="ministerios.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Ministries</a>
+                    <a href="horarios.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Service
+                        Times</a>
+                    <a href="contacto.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Contact</a>
+                    <a href="contacto.html"
+                       class="btn-primary inline-block text-center mt-4 py-3">Visit Us</a>
+                </div>
+            </div>
+        </div>
+
+        <main id="main-content">
+            <!-- ============ PAGE HEADER ============ -->
+            <section class="relative pt-20 md:pt-24 pb-20 bg-primary text-white">
+                <div class="container-custom relative z-10 text-center">
+                    <div class="reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">Get to
+                            know us
+                        </p>
+                        <h1 class="font-playfair text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-gold-accent to-warm-accent bg-clip-text text-transparent">
+                            About Us</h1>
+                        <p class="text-xl text-gray-300 max-w-3xl mx-auto">A story of faith, hope, and love that has
+                            transformed thousands of lives since 1985.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SVG Divider -->
+            <svg class="w-full h-20 -mt-1 bg-soft-gray"
+                 viewBox="0 0 1440 100"
+                 preserveAspectRatio="none">
+                <path fill="#F8FAFC"
+                      d="M0,0L1440,100L1440,0L0,0Z"></path>
+            </svg>
+
+            <!-- ============ OUR STORY - TIMELINE ============ -->
+            <section class="section-padding bg-soft-gray">
+                <div class="container-custom">
+                    <div class="text-center mb-16 reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">Our Story
+                        </p>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary">A legacy of faith</h2>
+                    </div>
+
+                    <!-- Timeline -->
+                    <div class="relative">
+                        <!-- Center line -->
+                        <div
+                             class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-gold-accent to-warm-accent rounded-full">
+                        </div>
+
+                        <!-- Timeline items -->
+                        <div class="space-y-12">
+                            <!-- Item 1 - 1985 -->
+                            <div class="reveal relative flex flex-col md:flex-row items-center">
+                                <div class="md:w-1/2 md:pr-12 md:text-right">
+                                    <div class="bg-white p-8 rounded-2xl shadow-xl card-hover">
+                                        <span class="text-gold-accent font-bold text-3xl font-playfair">1985</span>
+                                        <h3 class="font-playfair text-2xl font-bold mt-2 mb-4">The beginning</h3>
+                                        <p class="text-gray-600">It all started in a small home with just 12 families
+                                            who
+                                            gathered to worship and study the Bible. Pastor David Williams felt called
+                                            to
+                                            plant a church in Reidsville that would be a light in the community.</p>
+                                    </div>
+                                </div>
+                                <div
+                                     class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-8 h-8 bg-gold-accent rounded-full border-4 border-white shadow-lg z-10">
+                                </div>
+                                <div class="md:w-1/2 md:pl-12"></div>
+                            </div>
+
+                            <!-- Item 2 - 1995 -->
+                            <div class="reveal relative flex flex-col md:flex-row items-center">
+                                <div class="md:w-1/2 md:pr-12"></div>
+                                <div
+                                     class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-8 h-8 bg-gold-accent rounded-full border-4 border-white shadow-lg z-10">
+                                </div>
+                                <div class="md:w-1/2 md:pl-12">
+                                    <div class="bg-white p-8 rounded-2xl shadow-xl card-hover">
+                                        <span class="text-gold-accent font-bold text-3xl font-playfair">1995</span>
+                                        <h3 class="font-playfair text-2xl font-bold mt-2 mb-4">Rapid growth</h3>
+                                        <p class="text-gray-600">After 10 years, the community had grown to more than
+                                            500
+                                            members. We built our first church building and began expanding our
+                                            ministries
+                                            to reach more people.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Item 3 - 2005 -->
+                            <div class="reveal relative flex flex-col md:flex-row items-center">
+                                <div class="md:w-1/2 md:pr-12 md:text-right">
+                                    <div class="bg-white p-8 rounded-2xl shadow-xl card-hover">
+                                        <span class="text-gold-accent font-bold text-3xl font-playfair">2005</span>
+                                        <h3 class="font-playfair text-2xl font-bold mt-2 mb-4">Community outreach</h3>
+                                        <p class="text-gray-600">We opened our community center and launched outreach
+                                            programs, food support for families in need, and free classes for the
+                                            community.</p>
+                                    </div>
+                                </div>
+                                <div
+                                     class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-8 h-8 bg-gold-accent rounded-full border-4 border-white shadow-lg z-10">
+                                </div>
+                                <div class="md:w-1/2 md:pl-12"></div>
+                            </div>
+
+                            <!-- Item 4 - 2020 -->
+                            <div class="reveal relative flex flex-col md:flex-row items-center">
+                                <div class="md:w-1/2 md:pr-12"></div>
+                                <div
+                                     class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-8 h-8 bg-gold-accent rounded-full border-4 border-white shadow-lg z-10">
+                                </div>
+                                <div class="md:w-1/2 md:pl-12">
+                                    <div class="bg-white p-8 rounded-2xl shadow-xl card-hover">
+                                        <span class="text-gold-accent font-bold text-3xl font-playfair">2020</span>
+                                        <h3 class="font-playfair text-2xl font-bold mt-2 mb-4">Our current campus</h3>
+                                        <p class="text-gray-600">We opened our modern campus at 1891 Bethlehem Church
+                                            Rd,
+                                            with seating for more than 2,000 people and spaces designed for all our
+                                            ministries.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Item 5 - Presente -->
+                            <div class="reveal relative flex flex-col md:flex-row items-center">
+                                <div class="md:w-1/2 md:pr-12 md:text-right">
+                                    <div
+                                         class="bg-gradient-to-br from-primary to-deep-navy p-8 rounded-2xl shadow-xl card-hover text-white">
+                                        <span class="text-gold-accent font-bold text-3xl font-playfair">Today</span>
+                                        <h3 class="font-playfair text-2xl font-bold mt-2 mb-4">Looking ahead</h3>
+                                        <p class="text-gray-300">With more than 3,500 active members, we continue
+                                            growing
+                                            and building God's Kingdom. Our vision remains the same as day one: Love God
+                                            and serve people.</p>
+                                    </div>
+                                </div>
+                                <div
+                                     class="hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-8 h-8 bg-gold-accent rounded-full border-4 border-white shadow-lg z-10">
+                                </div>
+                                <div class="md:w-1/2 md:pl-12"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ MISSION, VISION, AND VALUES ============ -->
+            <section class="section-padding surface-b clip-path-wave"
+                     style="clip-path: polygon(0 15%, 100% 0, 100% 100%, 0% 100%); padding-top: 120px;">
+                <div class="container-custom">
+                    <div class="text-center mb-16 reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">Our
+                            Pillars
+                        </p>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary">Mission, Vision, and
+                            Values
+                        </h2>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <!-- Mission -->
+                        <div
+                             class="reveal glassmorphism bg-white/80 backdrop-blur-lg p-10 rounded-3xl shadow-2xl card-hover border border-gray-100">
+                            <div
+                                 class="w-20 h-20 bg-gradient-to-br from-gold-accent to-warm-accent rounded-full flex items-center justify-center mx-auto mb-6">
+                                <i class="fas fa-bullseye text-3xl text-white"></i>
+                            </div>
+                            <h3 class="font-playfair text-2xl font-bold text-center mb-4">Our Mission</h3>
+                            <p class="text-gray-600 text-center leading-relaxed">
+                                To make disciples of Jesus Christ who love God with all their heart, soul, and mind, and
+                                love their neighbor as themselves, transforming our community and the world through the
+                                love of Christ.
+                            </p>
+                        </div>
+
+                        <!-- Vision -->
+                        <div
+                             class="reveal glassmorphism bg-white/80 backdrop-blur-lg p-10 rounded-3xl shadow-2xl card-hover border border-gray-100">
+                            <div
+                                 class="w-20 h-20 bg-gradient-to-br from-sky-blue to-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                                <i class="fas fa-eye text-3xl text-white"></i>
+                            </div>
+                            <h3 class="font-playfair text-2xl font-bold text-center mb-4">Our Vision</h3>
+                            <p class="text-gray-600 text-center leading-relaxed">
+                                To be a church that reflects heaven on earth, where every person finds purpose, healing,
+                                and hope, impacting generations with the Gospel of Jesus Christ.
+                            </p>
+                        </div>
+
+                        <!-- Values -->
+                        <div
+                             class="reveal glassmorphism bg-white/80 backdrop-blur-lg p-10 rounded-3xl shadow-2xl card-hover border border-gray-100">
+                            <div
+                                 class="w-20 h-20 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                                <i class="fas fa-gem text-3xl text-white"></i>
+                            </div>
+                            <h3 class="font-playfair text-2xl font-bold text-center mb-4">Our Values</h3>
+                            <ul class="text-gray-600 space-y-2">
+                                <li class="flex items-center gap-2"><i
+                                       class="fas fa-check text-gold-accent"></i>Unconditional love</li>
+                                <li class="flex items-center gap-2"><i
+                                       class="fas fa-check text-gold-accent"></i>Integrity
+                                    and truth</li>
+                                <li class="flex items-center gap-2"><i
+                                       class="fas fa-check text-gold-accent"></i>Community
+                                    service</li>
+                                <li class="flex items-center gap-2"><i
+                                       class="fas fa-check text-gold-accent"></i>Excellence
+                                    in all we do</li>
+                                <li class="flex items-center gap-2"><i
+                                       class="fas fa-check text-gold-accent"></i>Inclusion
+                                    and diversity</li>
+                                <li class="flex items-center gap-2"><i class="fas fa-check text-gold-accent"></i>Radical
+                                    generosity</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ PARALLAX BANNER ============ -->
+            <section class="relative py-40 parallax-bg"
+                     style="background-image: url('https://images.unsplash.com/photo-1529070538776-5bc07fcf2f60?w=1920&q=80');">
+                <div class="absolute inset-0 bg-primary/85"></div>
+                <div class="container-custom relative z-10 text-center text-white">
+                    <div class="reveal max-w-4xl mx-auto">
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-6">"Go into all the world and preach
+                            the
+                            gospel"</h2>
+                        <p class="text-xl text-gray-300">Mark 16:15</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ LEADERSHIP ============ -->
+            <section class="section-padding bg-cream">
+                <div class="container-custom">
+                    <div class="text-center mb-16 reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">Leadership
+                            Team</p>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary">Those who guide us</h2>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <!-- Pastor 1 -->
+                        <div class="reveal bg-white rounded-2xl shadow-xl overflow-hidden card-hover">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80"
+                                 alt="David Thompson"
+                                 class="w-full h-64 object-cover"
+                                 loading="lazy">
+                            <div class="p-6 text-center">
+                                <h4 class="font-playfair text-xl font-bold">David Thompson</h4>
+                                <p class="text-gold-accent mb-2">Lead Pastor</p>
+                                <p class="text-gray-500 text-sm">Leading with wisdom since 2010</p>
+                            </div>
+                        </div>
+
+                        <!-- Pastor 2 -->
+                        <div class="reveal bg-white rounded-2xl shadow-xl overflow-hidden card-hover">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80"
+                                 alt="Sarah Johnson"
+                                 class="w-full h-64 object-cover"
+                                 loading="lazy">
+                            <div class="p-6 text-center">
+                                <h4 class="font-playfair text-xl font-bold">Sarah Johnson</h4>
+                                <p class="text-gold-accent mb-2">Associate Pastor</p>
+                                <p class="text-gray-500 text-sm">Pastoral care and small groups</p>
+                            </div>
+                        </div>
+
+                        <!-- Pastor 3 -->
+                        <div class="reveal bg-white rounded-2xl shadow-xl overflow-hidden card-hover">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80"
+                                 alt="Michael Chen"
+                                 class="w-full h-64 object-cover"
+                                 loading="lazy">
+                            <div class="p-6 text-center">
+                                <h4 class="font-playfair text-xl font-bold">Michael Chen</h4>
+                                <p class="text-gold-accent mb-2">Ministries Director</p>
+                                <p class="text-gray-500 text-sm">Youth and families</p>
+                            </div>
+                        </div>
+
+                        <!-- Pastor 4 -->
+                        <div class="reveal bg-white rounded-2xl shadow-xl overflow-hidden card-hover">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80"
+                                 alt="Emily Davis"
+                                 class="w-full h-64 object-cover"
+                                 loading="lazy">
+                            <div class="p-6 text-center">
+                                <h4 class="font-playfair text-xl font-bold">Emily Davis</h4>
+                                <p class="text-gold-accent mb-2">Worship Director</p>
+                                <p class="text-gray-500 text-sm">Music and arts</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ CTA ============ -->
+            <section class="section-padding bg-gradient-to-br from-primary to-deep-navy text-white">
+                <div class="container-custom text-center">
+                    <div class="reveal max-w-3xl mx-auto">
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-6">Want to be part of our family?
+                        </h2>
+                        <p class="text-xl text-gray-300 mb-10">There is a place for you at Bethlehem Church. We welcome
+                            you
+                            with open arms.</p>
+                        <a href="contacto.html"
+                           class="btn-primary inline-block">Contact Us Today</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ FOOTER ============ -->
+        </main>
+
+        <footer class="bg-primary text-white pt-16 pb-8 text-center md:text-left">
+            <div class="container-custom">
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                    <!-- Column 1 -->
+                    <div>
+                        <div class="flex items-center justify-center md:justify-start gap-3 mb-6">
+                            <div class="w-12 h-12 bg-gradient-to-br rounded-full flex items-center justify-center">
+                                <img src="assets/img/logo.png"
+                                     alt="Bethlehem Church logo"
+                                     width="48"
+                                     height="48">
+                            </div>
+                            <div>
+                                <h4 class="font-playfair text-xl font-bold">Bethlehem</h4>
+                                <p class="text-xs text-gray-400">Church</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-400 mb-6">A place where faith becomes family. Growing together in love for
+                            God and for others.</p>
+                        <div class="flex gap-4 justify-center md:justify-start">
+                            <a href="https://www.facebook.com/bethlehemreidsville"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Facebook"
+                               class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-gold-accent transition-colors">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.youtube.com/@bethlehemumcreidsville6639"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="YouTube"
+                               class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-gold-accent transition-colors">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Quick Links</h5>
+                        <ul class="space-y-3">
+                            <li><a href="index.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Home</a></li>
+                            <li><a href="quienes-somos.html"
+                                   class="text-gold-accent">About Us</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Ministries</a></li>
+                            <li><a href="horarios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Service Times</a></li>
+                            <li><a href="contacto.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Contact</a></li>
+                            <li><a href="privacy.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Privacy Policy</a>
+                            </li>
+                            <li><a href="terms.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Terms of Use</a></li>
+                            <li><a href="cookies.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Cookies Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Ministries</h5>
+                        <ul class="space-y-3">
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Youth</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Kids</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Women</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Men</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Worship</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Contact</h5>
+                        <ul class="space-y-4">
+                            <li class="flex items-start justify-center md:justify-start gap-3">
+                                <i class="fas fa-map-marker-alt text-gold-accent mt-1"></i>
+                                <span class="text-gray-400">1891 Bethlehem Church Rd<br>Reidsville, NC 27320</span>
+                            </li>
+                            <li class="flex items-center justify-center md:justify-start gap-3">
+                                <i class="fas fa-phone text-gold-accent"></i>
+                                <span class="text-gray-400">+1 (336) 623-4072</span>
+                            </li>
+                            <li class="flex items-center justify-center md:justify-start gap-3">
+                                <i class="fas fa-envelope text-gold-accent"></i>
+                                <span class="text-gray-400">info@bethlehemchurch.org</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="border-t border-secondary pt-8 text-center">
+                    <p class="text-gray-500">&copy; 2026 Bethlehem Church. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- ============ FLOATING BUTTONS ============ -->
+        <!-- Scroll to Top -->
+        <button id="scroll-top-btn"
+                class="fixed bottom-6 left-6 w-14 h-14 bg-gold-accent hover:bg-warm-accent text-white rounded-full shadow-2xl flex items-center justify-center text-xl z-50 transition-all opacity-0 invisible"
+                type="button"
+                aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+        <!-- JavaScript -->
+        <script src="./js/main.js"></script>
+    </body>
+
+</html>

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bethlehem Church//Website//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:prayer-night@bethlehemchurch.org
+DTSTAMP:20260518T000000Z
+SUMMARY:Prayer Night
+DESCRIPTION:Prayer Night at Bethlehem Church (first Friday of each month).
+LOCATION:Bethlehem Church\, 1891 Bethlehem Church Rd\, Reidsville\, NC 27320
+DTSTART;TZID=America/New_York:20260605T060000
+DTEND;TZID=America/New_York:20260605T080000
+RRULE:FREQ=MONTHLY;BYDAY=FR;BYSETPOS=1
+END:VEVENT
+END:VCALENDAR

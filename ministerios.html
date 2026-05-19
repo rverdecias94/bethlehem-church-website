@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1.0">
+        <title>Our Ministries - Bethlehem Church</title>
+        <meta name="description"
+              content="Explore all the ministries at Bethlehem Church. Youth, kids, women, men, worship, prayer, and more.">
+
+        <!-- Open Graph / Social Media -->
+        <meta property="og:title"
+              content="Ministries - Bethlehem Church">
+        <meta property="og:description"
+              content="Ministries for every age and season of life">
+        <meta property="og:type"
+              content="website">
+        <meta property="og:url"
+              content="https://bethlehemchurch.org/ministerios">
+        <meta property="og:image"
+              content="https://bethlehemchurch.org/assets/img/hero.png">
+        <meta property="og:locale"
+              content="en_US">
+
+        <!-- Google Fonts -->
+        <link rel="preconnect"
+              href="https://fonts.googleapis.com">
+        <link rel="preconnect"
+              href="https://fonts.gstatic.com"
+              crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Nunito+Sans:wght@300;400;600;700&family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+              rel="stylesheet">
+
+        <!-- Font Awesome -->
+        <link rel="stylesheet"
+              href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <!-- TailwindCSS -->
+        <link href="./css/main.css"
+              rel="stylesheet">
+    </head>
+
+    <body class="font-inter text-gray-800 bg-soft-gray">
+        <a class="skip-link"
+           href="#main-content">Skip to content</a>
+        <!-- ============ TOPBAR ============ -->
+        <div class="bg-primary text-white py-2">
+            <div class="container-custom">
+                <div class="flex flex-col md:flex-row justify-between items-center gap-3">
+                    <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center md:justify-start gap-2 sm:gap-4 text-sm w-full md:w-auto">
+                        <a href="tel:+13366234072"
+                           class="flex items-center gap-2 hover:text-gold-accent transition-colors">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (336) 623-4072</span>
+                        </a>
+                        <a href="mailto:info@bethlehemchurch.org"
+                           class="flex items-center gap-2 hover:text-gold-accent transition-colors">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@bethlehemchurch.org</span>
+                        </a>
+                    </div>
+                    <div class="flex flex-wrap items-center justify-center gap-3 w-full md:w-auto">
+                        <div class="flex gap-3 justify-center">
+                            <a href="https://www.facebook.com/bethlehemreidsville"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Facebook"
+                               class="hover:text-gold-accent transition-colors"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.youtube.com/@bethlehemumcreidsville6639"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="YouTube"
+                               class="hover:text-gold-accent transition-colors"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============ NAVBAR ============ -->
+        <nav id="navbar"
+             aria-label="Primary navigation"
+             class="sticky top-0 w-full z-50 transition-all duration-300 navbar-glass py-3">
+            <div class="container-custom">
+                <div class="flex justify-between items-center">
+                    <a href="index.html"
+                       class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-gradient-to-br rounded-full flex items-center justify-center">
+                            <img src="assets/img/logo.png"
+                                 alt="Bethlehem Church logo"
+                                 width="48"
+                                 height="48">
+                        </div>
+                        <div class="block leading-tight">
+                            <p class="font-playfair text-base sm:text-xl font-bold text-gray-900">Bethlehem</p>
+                            <p class="text-[10px] sm:text-xs text-gray-600">Church</p>
+                        </div>
+                    </a>
+
+                    <!-- Desktop Menu -->
+                    <div class="hidden lg:flex items-center gap-8">
+                        <a href="index.html"
+                           class="nav-link font-medium">Home</a>
+                        <a href="quienes-somos.html"
+                           class="nav-link font-medium">About Us</a>
+                        <a href="ministerios.html"
+                           class="nav-link font-medium text-gold-accent">Ministries</a>
+                        <a href="horarios.html"
+                           class="nav-link font-medium">Service Times</a>
+                        <a href="contacto.html"
+                           class="nav-link font-medium">Contact</a>
+                        <a href="contacto.html"
+                           class="btn-primary">Visit Us</a>
+                    </div>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-btn"
+                            class="lg:hidden text-2xl text-gray-800"
+                            type="button"
+                            aria-label="Open menu"
+                            aria-controls="mobile-menu"
+                            aria-expanded="false">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile menu overlay -->
+        <div id="mobile-overlay"
+             aria-hidden="true"
+             class="fixed inset-0 bg-black/50 backdrop-blur-sm z-40 hidden opacity-0 transition-opacity duration-300">
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu"
+             role="dialog"
+             aria-modal="true"
+             aria-label="Menu"
+             aria-hidden="true"
+             class="fixed top-0 left-0 h-full w-4/5 max-w-xs bg-white z-50 transform -translate-x-full transition-transform duration-300 lg:hidden">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-8">
+                    <div class="flex items-center gap-3">
+                        <div
+                             class="w-10 h-10 bg-gradient-to-br from-gold-accent to-warm-accent rounded-full flex items-center justify-center">
+                            <img src="assets/img/logo.png"
+                                 alt="Bethlehem Church logo"
+                                 width="28"
+                                 height="28"
+                                 class="w-7 h-7">
+                        </div>
+                        <span class="font-playfair text-lg font-bold">Bethlehem</span>
+                    </div>
+                    <button id="close-menu-btn"
+                            class="text-2xl text-gray-600 hover:text-gray-900"
+                            type="button"
+                            aria-label="Close menu">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="flex flex-col gap-4">
+                    <a href="index.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Home</a>
+                    <a href="quienes-somos.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">About
+                        Us</a>
+                    <a href="ministerios.html"
+                       class="block py-3 px-4 text-lg text-gold-accent bg-soft-gray rounded-lg transition-colors">Ministries</a>
+                    <a href="horarios.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Service
+                        Times</a>
+                    <a href="contacto.html"
+                       class="block py-3 px-4 text-lg text-gray-800 hover:bg-soft-gray hover:text-gold-accent rounded-lg transition-colors">Contact</a>
+                    <a href="contacto.html"
+                       class="btn-primary inline-block text-center mt-4 py-3">Visit Us</a>
+                </div>
+            </div>
+        </div>
+
+        <main id="main-content">
+            <!-- ============ PAGE HEADER ============ -->
+            <section class="relative pt-20 md:pt-24 pb-20 bg-primary text-white">
+                <div class="container-custom relative z-10 text-center">
+                    <div class="reveal">
+                        <p class="text-gold-accent uppercase tracking-widest mb-4 font-poppins font-semibold">Our
+                            Ministries
+                        </p>
+                        <h1 class="font-playfair text-5xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-gold-accent to-warm-accent bg-clip-text text-transparent">
+                            Growing together in faith</h1>
+                        <p class="text-xl text-gray-300 max-w-3xl mx-auto">There is a place for every member of your
+                            family.
+                            Find the ministry that's right for you.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SVG Divider -->
+            <svg class="w-full h-20 -mt-1 bg-soft-gray"
+                 viewBox="0 0 1440 100"
+                 preserveAspectRatio="none">
+                <path fill="#F8FAFC"
+                      d="M0,0L1440,100L1440,0L0,0Z"></path>
+            </svg>
+
+            <!-- ============ INTRODUCTION ============ -->
+            <section class="section-padding bg-soft-gray">
+                <div class="container-custom">
+                    <div class="max-w-4xl mx-auto text-center reveal">
+                        <h2 class="font-playfair text-4xl font-bold text-primary mb-6">Everyone can find their place
+                        </h2>
+                        <p class="text-xl text-gray-600 leading-relaxed">
+                            At Bethlehem Church, we believe each person has unique gifts from God to serve. Our
+                            ministries
+                            are designed to help you discover, develop, and use those gifts for His glory and the good
+                            of
+                            our community.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ MINISTRY LIST ============ -->
+            <section class="section-padding surface-a pt-0">
+                <div class="container-custom">
+                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- 1. Youth Ministry -->
+                        <div id="jovenes"
+                             class="reveal bg-white rounded-3xl shadow-xl overflow-hidden ministry-card group scroll-mt-28">
+                            <div class="relative h-64 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1529070538776-5bc07fcf2f60?w=600&q=80"
+                                     alt="Youth Ministry"
+                                     class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                     loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+                                <div class="absolute bottom-4 left-4">
+                                    <div class="w-16 h-16 bg-gold-accent rounded-full flex items-center justify-center">
+                                        <i class="fas fa-users text-2xl text-white"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <h3 class="font-playfair text-2xl font-bold mb-3">Youth Ministry</h3>
+                                <p class="text-gray-600 mb-6">A vibrant space for ages 13–25 to explore faith, build
+                                    friendships, and discover purpose in Christ. Weekly gatherings, retreats, and
+                                    missions.
+                                </p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-gray-500"><i class="fas fa-calendar mr-2"></i>Fridays 7:00
+                                        PM</span>
+                                    <a href="contacto.html#contact-form"
+                                       class="text-gold-contrast font-semibold hover:underline">Learn more →</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2. Ministerio Infantil -->
+                        <div id="infantil"
+                             class="reveal bg-white rounded-3xl shadow-xl overflow-hidden ministry-card group scroll-mt-28">
+                            <div class="relative h-64 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80"
+                                     alt="Kids Ministry"
+                                     class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                     loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+                                <div class="absolute bottom-4 left-4">
+                                    <div class="w-16 h-16 bg-sky-blue rounded-full flex items-center justify-center">
+                                        <i class="fas fa-child text-2xl text-white"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <h3 class="font-playfair text-2xl font-bold mb-3">Kids Ministry</h3>
+                                <p class="text-gray-600 mb-6">A special program for ages 0–12. Through games, music, and
+                                    Bible teaching, we build a foundation of faith for the little ones.</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-gray-500"><i class="fas fa-calendar mr-2"></i>Sundays
+                                        10:00
+                                        AM</span>
+                                    <a href="contacto.html#contact-form"
+                                       class="text-gold-contrast font-semibold hover:underline">Learn more →</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3. Women's Ministry -->
+                        <div class="reveal bg-white rounded-3xl shadow-xl overflow-hidden ministry-card group">
+                            <div class="relative h-64 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80"
+                                     alt="Women's Ministry"
+                                     class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                     loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+                                <div class="absolute bottom-4 left-4">
+                                    <div class="w-16 h-16 bg-pink-500 rounded-full flex items-center justify-center">
+                                        <i class="fas fa-female text-2xl text-white"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <h3 class="font-playfair text-2xl font-bold mb-3">Women's Ministry</h3>
+                                <p class="text-gray-600 mb-6">A space for healing, growth, and fellowship for all women.
+                                    Monthly gatherings, Bible studies, retreats, and prayer times.</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-gray-500"><i class="fas fa-calendar mr-2"></i>2nd
+                                        Saturday</span>
+                                    <a href="contacto.html#contact-form"
+                                       class="text-gold-contrast font-semibold hover:underline">Learn more →</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4. Men's Ministry -->
+                        <div class="reveal bg-white rounded-3xl shadow-xl overflow-hidden ministry-card group">
+                            <div class="relative h-64 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=600&q=80"
+                                     alt="Men's Ministry"
+                                     class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                     loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+                                <div class="absolute bottom-4 left-4">
+                                    <div class="w-16 h-16 bg-blue-700 rounded-full flex items-center justify-center">
+                                        <i class="fas fa-male text-2xl text-white"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <h3 class="font-playfair text-2xl font-bold mb-3">Men's Ministry</h3>
+                                <p class="text-gray-600 mb-6">Connecting men to lead in their home, church, and
+                                    community.
+                                    Breakfasts, Bible studies, activities, and missions.</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-gray-500"><i class="fas fa-calendar mr-2"></i>1st Saturday
+                                        8:00 AM</span>
+                                    <a href="contacto.html#contact-form"
+                                       class="text-gold-contrast font-semibold hover:underline">Learn more →</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 7. Discipulado -->
+                        <div class="reveal bg-white rounded-3xl shadow-xl overflow-hidden ministry-card group">
+                            <div class="relative h-64 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1428908728771-20555c7a8aa9?w=600&q=80"
+                                     alt="Discipleship"
+                                     class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                     loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+                                <div class="absolute bottom-4 left-4">
+                                    <div class="w-16 h-16 bg-emerald-600 rounded-full flex items-center justify-center">
+                                        <i class="fas fa-book-bible text-2xl text-white"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <h3 class="font-playfair text-2xl font-bold mb-3">Discipleship</h3>
+                                <p class="text-gray-600 mb-6">Small groups in homes where we study the Bible, share
+                                    life,
+                                    and support one another. We grow together.</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-gray-500"><i class="fas fa-calendar mr-2"></i>Wednesdays
+                                        7:00 PM</span>
+                                    <a href="contacto.html#contact-form"
+                                       class="text-gold-contrast font-semibold hover:underline">Learn more →</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 8. Prayer -->
+                        <div id="oracion"
+                             class="reveal bg-white rounded-3xl shadow-xl overflow-hidden ministry-card group scroll-mt-28">
+                            <div class="relative h-64 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600&q=80"
+                                     alt="Prayer Ministry"
+                                     class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                                     loading="lazy">
+                                <div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+                                <div class="absolute bottom-4 left-4">
+                                    <div class="w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center">
+                                        <i class="fas fa-hands-praying text-2xl text-white"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="p-8">
+                                <h3 class="font-playfair text-2xl font-bold mb-3">Prayer Ministry</h3>
+                                <p class="text-gray-600 mb-6">We intercede for our church, city, and nation. 24/7
+                                    prayer,
+                                    all-night vigils, and community fasts.</p>
+                                <div class="flex items-center justify-between">
+                                    <span class="text-sm text-gray-500"><i class="fas fa-calendar mr-2"></i>Saturdays
+                                        6:00 AM</span>
+                                    <a href="contacto.html#contact-form"
+                                       class="text-gold-contrast font-semibold hover:underline">Learn more →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ SERVE CTA ============ -->
+            <section class="section-padding bg-gradient-to-br from-primary to-deep-navy text-white">
+                <div class="container-custom text-center">
+                    <div class="reveal max-w-3xl mx-auto">
+                        <i class="fas fa-hands-holding-heart text-6xl text-gold-accent mb-8"></i>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold mb-6">Want to serve?</h2>
+                        <p class="text-xl text-gray-300 mb-10">
+                            There is a place for your gifts on our team. Every person is important and needed to build
+                            up
+                            the church.
+                        </p>
+                        <a href="contacto.html"
+                           class="btn-primary inline-block">I Want to Serve</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ============ FOOTER ============ -->
+        <footer class="bg-primary text-white pt-16 pb-8 text-center md:text-left">
+            <div class="container-custom">
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                    <!-- Column 1 -->
+                    <div>
+                        <div class="flex items-center justify-center md:justify-start gap-3 mb-6">
+                            <div class="w-12 h-12 bg-gradient-to-br rounded-full flex items-center justify-center">
+                                <img src="assets/img/logo.png"
+                                     alt="Bethlehem Church logo"
+                                     width="48"
+                                     height="48">
+                            </div>
+                            <div>
+                                <h4 class="font-playfair text-xl font-bold">Bethlehem</h4>
+                                <p class="text-xs text-gray-400">Church</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-400 mb-6">A place where faith becomes family. Growing together in love for
+                            God and for others.</p>
+                        <div class="flex gap-4 justify-center md:justify-start">
+                            <a href="https://www.facebook.com/bethlehemreidsville"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="Facebook"
+                               class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-gold-accent transition-colors">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="https://www.youtube.com/@bethlehemumcreidsville6639"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               aria-label="YouTube"
+                               class="w-10 h-10 bg-secondary rounded-full flex items-center justify-center hover:bg-gold-accent transition-colors">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Quick Links</h5>
+                        <ul class="space-y-3">
+                            <li><a href="index.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Home</a></li>
+                            <li><a href="quienes-somos.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">About Us</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gold-accent">Ministries</a></li>
+                            <li><a href="horarios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Service Times</a></li>
+                            <li><a href="contacto.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Contact</a></li>
+                            <li><a href="privacy.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Privacy Policy</a>
+                            </li>
+                            <li><a href="terms.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Terms of Use</a></li>
+                            <li><a href="cookies.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Cookies Policy</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Ministries</h5>
+                        <ul class="space-y-3">
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Youth</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Kids</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Women</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Men</a></li>
+                            <li><a href="ministerios.html"
+                                   class="text-gray-400 hover:text-gold-accent transition-colors">Worship</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4 -->
+                    <div>
+                        <h5 class="font-playfair text-lg font-bold mb-6">Contact</h5>
+                        <ul class="space-y-4">
+                            <li class="flex items-start justify-center md:justify-start gap-3">
+                                <i class="fas fa-map-marker-alt text-gold-accent mt-1"></i>
+                                <span class="text-gray-400">1891 Bethlehem Church Rd<br>Reidsville, NC 27320</span>
+                            </li>
+                            <li class="flex items-center justify-center md:justify-start gap-3">
+                                <i class="fas fa-phone text-gold-accent"></i>
+                                <span class="text-gray-400">+1 (336) 623-4072</span>
+                            </li>
+                            <li class="flex items-center justify-center md:justify-start gap-3">
+                                <i class="fas fa-envelope text-gold-accent"></i>
+                                <span class="text-gray-400">info@bethlehemchurch.org</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="border-t border-secondary pt-8 text-center">
+                    <p class="text-gray-500">&copy; 2026 Bethlehem Church. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- ============ FLOATING BUTTONS ============ -->
+        <!-- Scroll to Top -->
+        <button id="scroll-top-btn"
+                class="fixed bottom-6 left-6 w-14 h-14 bg-gold-accent hover:bg-warm-accent text-white rounded-full shadow-2xl flex items-center justify-center text-xl z-50 transition-all opacity-0 invisible"
+                type="button"
+                aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+        <!-- JavaScript -->
+        <script src="./js/main.js"></script>
+    </body>
+
+</html>
