@@ -1,0 +1,9 @@
+node_modules/
+.git/
+.trae/
+
+package.json
+package-lock.json
+postcss.config.js
+tailwind.config.js
+wrangler.jsonc
